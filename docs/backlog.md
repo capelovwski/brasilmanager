@@ -1,6 +1,7 @@
-# Backlog – Brasil Manager 2000
+# Backlog – Pofexô Simulator
 
 ## Feito
+- 0.31.6: versão atual (sincronizada do artefato do claude.ai).
 - 0.27.0: versão desktop (menu lateral, duas colunas, pop-ups).
 - 0.26.0: pré-temporada com amistosos opcionais (até 3, contra 8 clubes sorteados; não valem ponto, dão ritmo e bilheteria, cansam e têm risco pequeno de lesão).
 - 0.26.0: modo leve para o celular não esquentar.
